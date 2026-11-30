@@ -1,7 +1,7 @@
 {
- "key": "ee470912",
+ "key": "a46e9040",
  "stars": 19,
- "contributions": 1845,
+ "contributions": 1499,
  "repos": 108,
  "followers": 5,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 15
  },
  "pins": [],
