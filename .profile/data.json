@@ -1,5 +1,5 @@
 {
- "key": "deef6575",
+ "key": "9c972d9f",
  "stars": 19,
  "contributions": 1400,
  "repos": 108,
@@ -128,9 +128,13 @@
    {
     "c": 0,
     "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
     "today": true
    },
-   null,
    null,
    null
   ]
