@@ -1,5 +1,5 @@
 {
- "key": "ffeca1de",
+ "key": "267503c",
  "stars": 19,
  "contributions": 1401,
  "repos": 108,
@@ -138,13 +138,17 @@
    {
     "c": 0,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 15
  },
  "pins": [],
