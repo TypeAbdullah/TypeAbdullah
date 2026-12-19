@@ -1,13 +1,13 @@
 {
- "key": "df5f5872",
+ "key": "ac9dfb35",
  "stars": 19,
- "contributions": 1404,
- "repos": 108,
+ "contributions": 1406,
+ "repos": 110,
  "followers": 5,
  "languages": [
   [
    "Python",
-   5933641
+   5871369
   ],
   [
    "TypeScript",
@@ -141,14 +141,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 19,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 15
  },
  "pins": [],
@@ -312,6 +312,24 @@
    "fork": false,
    "stars": 1,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "photography-website",
+   "url": "https://github.com/TypeAbdullah/photography-website",
+   "text": "A modern photography portfolio website built with Next.js 16 featuring interactive maps photo management and a comprehensive dashboard.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "mcloudfast",
+   "url": "https://github.com/TypeAbdullah/mcloudfast",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
    "topics": []
   },
   {
@@ -1059,24 +1077,6 @@
   {
    "name": "MayhemAutoForward",
    "url": "https://github.com/TypeAbdullah/MayhemAutoForward",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "Mayhem-Renamer",
-   "url": "https://github.com/TypeAbdullah/Mayhem-Renamer",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "NewFSuBB",
-   "url": "https://github.com/TypeAbdullah/NewFSuBB",
    "text": "",
    "fork": false,
    "stars": 0,
